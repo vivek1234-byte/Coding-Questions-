@@ -1,3 +1,4 @@
+// This code is leetcode question 31 next permutation 
 import java.util.*;
 class nextPerm {
     public void nextPermutation(int[] nums) {
@@ -30,3 +31,4 @@ class nextPerm {
         }
     }
 }
+
